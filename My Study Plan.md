@@ -1,5 +1,12 @@
 # 📘 My Study Plan 学习计划
 
+## Prioritized
+1.**Github Remotion Setting**
+2.**Tidy Up Study Plan Notes**
+3.**Shadowing App Design**
+4.**Vibe Coding Video Preparation**
+
+
 ## 🧭 Principles 原则
 1. **Output over input** 以输出为主 — understand theory, spend time coding
 2. **Build first, look up when stuck** 先动手，卡住再查
@@ -12,7 +19,6 @@
 | Side 副线 | CS50 (Less Comfortable 基础版) | Tue & Thu afternoons 周二、四下午 |
 | Japanese 日语 | JLPT N1 (July 2027) | Now–Mar ~55 min/day; Apr–Jun 1–1.5 h/day |
 | English 英语 | Podcasts + dev log + explain code 讲代码 | Evening 晚上 |
-
 
 ## ⏰ Daily Routine 每天（Mon–Sat）
 | Time 时间 | Task 内容 |
@@ -32,10 +38,6 @@
 - [ ] 1 lab / workshop / PS problem 完成 1 个练习
 - [ ] Commit dev log 提交日志
 - [ ] English podcast 英文播客
-
-## 📅 Weekly 每周
-- **Sat 周六**: study + build a small page without tutorials 不看教程做小页面 + review with Claude 复盘 + 2-min English video 录英文视频
-- **Sun 周日**: rest 休息 + 1 Japanese conversation 日语对话 (italki / HelloTalk)
 
 ## 🟦 freeCodeCamp
 - **Theory 理论**: skim, don't memorize 快速过，不背
