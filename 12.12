@@ -1,0 +1,18 @@
+# 12.12 learning log
+
+## plan
+- [ ] freecodecamp: flex box: build a page of playing cards(*)
+- [ ] freecodecamp: flex box: lab
+- [ ] freecodecamp: typography: working with CSS fonts
+- [ ] freecodecamp: typography: lab
+- [ ] freecodecamp: typography: quiz
+- [ ] CS50: shorts: Dynamic Memory Allocation
+- [ ] CS50: shorts: Defining Custom Types
+- [ ] CS50: shorts: Pointers
+- [ ] CS50: Submit Volume
+
+## learning log
+- **Done:** Finished the CSS Flexbox lab.
+- **Stuck:** Didn't understand why justify-content didn't work. (It was because I forgot display: flex.)
+- **Next:** Start the Flexbox photo gallery workshop.
+
