@@ -1,10 +1,10 @@
 # 📘 My Study Plan 学习计划
 
 ## Prioritized
-1.**Github Remotion Setting**
-2.**Tidy Up Study Plan Notes**
-3.**Shadowing App Design**
-4.**Vibe Coding Video Preparation**
+1.**Github Remotion Setting**  — 
+2.**Tidy Up Study Plan Notes** — 
+3.**Shadowing App Design** — 
+4.**Vibe Coding Video Preparation** — 
 
 
 ## 🧭 Principles 原则
